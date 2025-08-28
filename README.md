@@ -96,12 +96,3 @@ explanation, and suggested improvements.
 
 ------------------------------------------------------------------------
 
-## 📄 Example Report
-
-See [`sample_report.md`](./sample_report.md) for an example output.
-
-------------------------------------------------------------------------
-
-## 👨‍💻 Author
-
-Built for hackathon submission 🚀
